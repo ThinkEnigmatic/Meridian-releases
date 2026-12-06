@@ -21,8 +21,8 @@ This build includes a **3-day free trial**, no account or card required. After t
 once** — the same price as the Mac App Store listing, no subscription.
 
 When the trial ends, the app will prompt you to buy; you can also buy anytime from
-**[the license page](https://integratedagentics.lemonsqueezy.com/checkout/buy/47093c79-27e5-4be9-a4e1-665275b13612)**.
-Checkout is handled by LemonSqueezy — after paying, you'll get a license key by email. Enter it in
+**[the license page](https://buy.polar.sh/polar_cl_Ud715EtBbEWKmixiKhVEEH68ydUBSOTfC2Srg4G3YuP)**.
+Checkout is handled by Polar — after paying, you'll get a license key by email. Enter it in
 the app (on the trial-ended screen, or **Settings → License**) to unlock it permanently on that
 device.
 
